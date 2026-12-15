@@ -437,4 +437,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/astha7468/Leetcode-Solutions/tree/master/0130-surrounded-regions) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/astha7468/Leetcode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
